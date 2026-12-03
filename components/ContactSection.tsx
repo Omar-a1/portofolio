@@ -24,7 +24,7 @@ export default function ContactSection() {
     setTimeout(() => {
       setIsSubmitting(false);
       setIsSubmitted(true);
-      const mailtoLink = `mailto:3ommar.a@gmail.com?subject=${encodeURIComponent(
+      const mailtoLink = `mailto:3ommar.mail@gmail.com?subject=${encodeURIComponent(
         "تواصل جديد من موقعك الشخصي"
       )}&body=${encodeURIComponent(
         `الاسم: ${formData.name}\nالبريد: ${formData.email}\n\nالرسالة:\n${formData.message}`
@@ -54,7 +54,7 @@ export default function ContactSection() {
               className="channel-row"
             >
               <span className="channel-label">البريد الإلكتروني المباشر</span>
-              <span className="channel-val">3ommar.a@gmail.com</span>
+              <span className="channel-val">3ommar.mail@gmail.com</span>
             </a>
 
             <a
