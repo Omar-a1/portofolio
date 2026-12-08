@@ -13,8 +13,6 @@ export default function HeroSection({ onNavigate }: HeroSectionProps) {
         <div className="hero-editorial-grid">
           {/* Main Text Content */}
           <div className="hero-editorial-text">
-            
-
             <h1 className="hero-main-title">أهلاً، أنا عمر</h1>
 
             <h2 className="hero-role-title">

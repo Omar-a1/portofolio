@@ -1,0 +1,9 @@
+export { default as HeroSection } from "./HeroSection";
+export { default as AboutSection } from "./AboutSection";
+export { default as SkillsSplitSection } from "./skills/SkillsSplitSection";
+export { default as SkillColumn } from "./skills/SkillColumn";
+export { default as ProjectsSection } from "./projects/ProjectsSection";
+export { default as ProjectCard } from "./projects/ProjectCard";
+export { default as ContactSection } from "./contact/ContactSection";
+export { default as ContactChannels } from "./contact/ContactChannels";
+export { default as ContactForm } from "./contact/ContactForm";

@@ -1,14 +1,16 @@
 "use client";
 
 import { useState, useEffect, useCallback, useRef } from "react";
-import Navbar from "@/components/Navbar";
-import HeroSection from "@/components/HeroSection";
-import AboutSection from "@/components/AboutSection";
-import SkillsSplitSection from "@/components/SkillsSplitSection";
-import ProjectsSection from "@/components/ProjectsSection";
-import ContactSection from "@/components/ContactSection";
-import SectionDivider from "@/components/SectionDivider";
-import Footer from "@/components/Footer";
+import {
+  Navbar,
+  Footer,
+  HeroSection,
+  AboutSection,
+  SkillsSplitSection,
+  ProjectsSection,
+  ContactSection,
+  SectionDivider,
+} from "@/components";
 
 export default function Home() {
   const [activeTab, setActiveTab] = useState("home");

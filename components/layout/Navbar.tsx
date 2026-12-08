@@ -2,6 +2,8 @@
 
 import { useState, useEffect } from "react";
 import { Menu, X, ArrowUpLeft } from "lucide-react";
+import { navItems } from "@/data/portfolio";
+import MobileNavDrawer from "./MobileNavDrawer";
 
 interface NavbarProps {
   activeTab: string;
@@ -10,14 +12,6 @@ interface NavbarProps {
 
 export default function Navbar({ activeTab, onNavigate }: NavbarProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-
-  const navItems = [
-    { id: "home", label: "الرئيسية" },
-    { id: "about", label: "عني" },
-    { id: "skills", label: "المهارات والتخصص" },
-    { id: "projects", label: "مشاريعي" },
-    { id: "contact", label: "تواصل معي" },
-  ];
 
   const handleNavClick = (id: string) => {
     setMobileMenuOpen(false);
@@ -37,11 +31,7 @@ export default function Navbar({ activeTab, onNavigate }: NavbarProps) {
 
   // Prevent background body scroll when mobile menu is open
   useEffect(() => {
-    if (mobileMenuOpen) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "";
-    }
+    document.body.style.overflow = mobileMenuOpen ? "hidden" : "";
     return () => {
       document.body.style.overflow = "";
     };
@@ -103,48 +93,13 @@ export default function Navbar({ activeTab, onNavigate }: NavbarProps) {
         </div>
       </div>
 
-      {/* Mobile Navigation Drawer / Dropdown */}
-      <div className={`mobile-nav-drawer ${mobileMenuOpen ? "open" : ""}`}>
-        <div className="mobile-nav-content">
-          <ul className="mobile-nav-list">
-            {navItems.map((item, index) => {
-              const isActive = activeTab === item.id;
-              return (
-                <li key={item.id} className="mobile-nav-item">
-                  <button
-                    onClick={() => handleNavClick(item.id)}
-                    className={`mobile-nav-link ${isActive ? "active" : ""}`}
-                  >
-                    <span className="mobile-link-num">0{index + 1}</span>
-                    <span className="mobile-link-label">{item.label}</span>
-                  </button>
-                </li>
-              );
-            })}
-          </ul>
-
-          <div className="mobile-nav-footer">
-            <p className="mobile-nav-desc">
-              مطور واجهات وتطبيقات متكاملة (Full Stack Developer)
-            </p>
-            <a
-              href="mailto:3ommar.a@gmail.com"
-              className="mobile-nav-email"
-              dir="ltr"
-            >
-              3ommar.a@gmail.com
-            </a>
-          </div>
-        </div>
-      </div>
-
-      {/* Overlay backdrop for mobile */}
-      {mobileMenuOpen && (
-        <div
-          className="mobile-backdrop"
-          onClick={() => setMobileMenuOpen(false)}
-        />
-      )}
+      <MobileNavDrawer
+        isOpen={mobileMenuOpen}
+        items={navItems}
+        activeTab={activeTab}
+        onSelect={handleNavClick}
+        onClose={() => setMobileMenuOpen(false)}
+      />
     </header>
   );
 }
