@@ -1,18 +1,19 @@
 import type { Metadata } from "next";
-import { Cairo, Tajawal, Inter } from "next/font/google";
+import localFont from "next/font/local";
+import { Inter } from "next/font/google";
 import "./globals.css";
 
-const cairo = Cairo({
-  variable: "--font-cairo",
-  subsets: ["arabic", "latin"],
-  weight: ["400", "500", "600", "700", "800", "900"],
+const koLab = localFont({
+  src: "../public/KOLab-Bold.woff2",
+  variable: "--font-ko-lab",
+  weight: "700",
   display: "swap",
 });
 
-const tajawal = Tajawal({
-  variable: "--font-tajawal",
-  subsets: ["arabic", "latin"],
-  weight: ["400", "500", "700", "800"],
+const koSans = localFont({
+  src: "../public/KOSans-Bold.woff2",
+  variable: "--font-ko-sans",
+  weight: "700",
   display: "swap",
 });
 
@@ -45,7 +46,7 @@ export default function RootLayout({
   return (
     <html lang="ar" dir="rtl" className="scroll-smooth">
       <body
-        className={`${cairo.variable} ${tajawal.variable} ${inter.variable}`}
+        className={`${koLab.variable} ${koSans.variable} ${inter.variable}`}
       >
         {children}
       </body>

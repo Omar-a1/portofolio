@@ -17,6 +17,7 @@ export default function MobileNavDrawer({
   onSelect,
   onClose,
 }: MobileNavDrawerProps) {
+  const email = "3ommar.mail@gmail.com";
   return (
     <>
       <div className={`mobile-nav-drawer ${isOpen ? "open" : ""}`}>
@@ -43,11 +44,11 @@ export default function MobileNavDrawer({
               مطور واجهات وتطبيقات متكاملة (Full Stack Developer)
             </p>
             <a
-              href="mailto:3ommar.a@gmail.com"
+              href={`mailto:${email}`}
               className="mobile-nav-email"
               dir="ltr"
             >
-              3ommar.a@gmail.com
+              {email}
             </a>
           </div>
         </div>
