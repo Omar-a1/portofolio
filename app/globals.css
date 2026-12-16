@@ -1224,3 +1224,50 @@ nextjs-portal,
 button, a, input, select, textarea {
   -webkit-tap-highlight-color: transparent;
 }
+
+/* ==============================================================
+   Projects Carousel (RTL & Mobile Responsive)
+   ============================================================== */
+.projects-carousel-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.projects-carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.carousel-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: var(--radius-full);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-divider);
+  color: var(--text-primary);
+  transition: all var(--trans-fast);
+}
+
+.carousel-nav-btn:hover:not(:disabled) {
+  background-color: var(--accent-plum);
+  border-color: var(--accent-plum);
+  color: #ffffff;
+}
+
+.carousel-nav-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+@media (min-width: 860px) {
+  .projects-carousel-controls {
+    justify-content: flex-end;
+    margin-top: 1.75rem;
+  }
+}

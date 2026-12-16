@@ -47,7 +47,7 @@ export default function HeroSection({ onNavigate }: HeroSectionProps) {
           <div className="hero-editorial-photo">
             <div className="photo-matte-frame">
               <Image
-                src="/images/hero-avatar.png"
+                src="images/1796840965389~2.jpg"
                 alt="عمر عبد الله"
                 fill
                 priority

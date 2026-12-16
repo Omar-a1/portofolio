@@ -130,7 +130,7 @@ export const projectsList: ProjectItem[] = [
     category: "تطبيق ويب ديني متكامل",
     problemSolved:
       "توفير بيئة هادئة وبسيطة لقراءة ومتابعة الورد والأذكار اليومية بدون إعلانات مزعجة أو تشويش بصري، مع دعم التصفح السريع والعمل دون انقطاع.",
-    tags: ["Html", "Css", "Java script", "Pure CSS", "Responsive"],
+    tags: ["HTML", "CSS", "JavaScript", "Pure CSS", "Responsive"],
     demoUrl: "https://zakkerr.vercel.app",
     githubUrl: "https://github.com/3ommar-a/zakker",
     image: "/images/project-zakker.png",
@@ -154,7 +154,7 @@ export const projectsList: ProjectItem[] = [
     category: "صفحة هبوط رقمية عالية التحويل",
     problemSolved:
       "صياغة صفحة هبوط تفاعلية لمنتج تقني توضح القيمة الجوهرية للخدمة وتشجع الزوار على اتخاذ الإجراء من خلال تجربة تصفح سلسة ومقنعة.",
-    tags: ["Html", "UI/UX", "Interactive Web", "Css", "Performance"],
+    tags: ["HTML", "UI/UX", "Interactive Web", "CSS", "Performance"],
     demoUrl: "https://engz-app.vercel.app",
     githubUrl: "https://github.com/3ommar-a/engz-landing",
     image: "/images/project-engz.png",
@@ -165,7 +165,7 @@ export const contactChannels: ContactChannel[] = [
   {
     label: "البريد الإلكتروني المباشر",
     value: "3ommar.mail@gmail.com",
-    href: "mailto:3ommar.a@gmail.com",
+    href: "mailto:3ommar.mail@gmail.com",
   },
   {
     label: "واتساب (محادثة مباشرة)",
