@@ -132,7 +132,7 @@ export const projectsList: ProjectItem[] = [
       "توفير بيئة هادئة وبسيطة لقراءة ومتابعة الورد والأذكار اليومية بدون إعلانات مزعجة أو تشويش بصري، مع دعم التصفح السريع والعمل دون انقطاع.",
     tags: ["HTML", "CSS", "JavaScript", "Pure CSS", "Responsive"],
     demoUrl: "https://zakkerr.vercel.app",
-    githubUrl: "https://github.com/3ommar-a/zakker",
+    githubUrl: "https://github.com/Omar-a1/zakker",
     image: "/images/project-zakker.png",
   },
   {
@@ -144,7 +144,7 @@ export const projectsList: ProjectItem[] = [
       "تنظيم سجلات العملاء والحالات والمهام في لوحة تحكم واحدة وسريعة، مما يقلل الوقت الضائع في المتابعات اليدوية ويزيد من دقة تتبع البيانات.",
     tags: ["JavaScript", "Node.js", "Express", "Database (Mongo DB)"],
     demoUrl: "https://mycustomers.vercel.app",
-    githubUrl: "https://github.com/3ommar-a/mycustomers",
+    githubUrl: "https://github.com/Omar-a1/mycustomers",
     image: "/images/project-customers.png",
   },
   {
@@ -156,8 +156,20 @@ export const projectsList: ProjectItem[] = [
       "صياغة صفحة هبوط تفاعلية لمنتج تقني توضح القيمة الجوهرية للخدمة وتشجع الزوار على اتخاذ الإجراء من خلال تجربة تصفح سلسة ومقنعة.",
     tags: ["HTML", "UI/UX", "Interactive Web", "CSS", "Performance"],
     demoUrl: "https://engz-app.vercel.app",
-    githubUrl: "https://github.com/3ommar-a/engz-landing",
+    githubUrl: "https://github.com/Omar-a1/engz-app",
     image: "/images/project-engz.png",
+  },
+  {
+    id: "sohba",
+    num: "04",
+    title: "منصة صُحبة — شبكة تواصل وتعارف",
+    category: "تطبيق ويب اجتماعي متكامل",
+    problemSolved:
+      "منصة اجتماعية تتيح للمستخدمين التعرّف على أشخاص جدد ومتابعة حساباتهم (Follow) والتفاعل معهم بسهولة عبر واجهة سريعة ومريحة.",
+    tags: ["React", "Vite", "Express.js", "Node.js", "Full Stack"],
+    demoUrl: "https://sohba-friends.vercel.app/",
+    githubUrl: "https://github.com/Omar-a1/sohba",
+    image: "/images/project-sohba-light.jpg",
   },
 ];
 

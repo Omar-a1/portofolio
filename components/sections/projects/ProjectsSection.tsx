@@ -27,12 +27,14 @@ export default function ProjectsSection() {
           }}
         >
           <div className="projects-section-topbar">
-            <SectionHeader
-              index="03"
-              label="أعمال مختارة"
-              title="المشاريع المنفذة"
-              lead="أمثلة واقعية على تطبيقات وأنظمة قمت بتطويرها لحل مشكلات فعلية وتقديم قيمة حقيقية للمستخدمين."
-            />
+            <div className="projects-section-header-group">
+              <SectionHeader
+                index="03"
+                label="أعمال مختارة"
+                title="المشاريع المنفذة"
+                lead="أمثلة واقعية على تطبيقات وأنظمة قمت بتطويرها لحل مشكلات فعلية وتقديم قيمة حقيقية للمستخدمين."
+              />
+            </div>
 
             <div className="projects-carousel-controls-top">
               <CarouselPrevious />

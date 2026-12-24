@@ -170,7 +170,7 @@ nextjs-portal,
   left: 0;
   right: 0;
   z-index: 100;
-  background-color: rgba(18, 18, 20, 0.8);
+  background-color: rgba(18, 18, 20, 0.953);
   -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
   border-bottom: 0.5px solid var(--border-divider); 
@@ -261,7 +261,7 @@ nextjs-portal,
   justify-content: center;
   gap: 6px;
   padding: 8px 18px;
-  border-radius: var(--radius-sm);
+  border-radius: 3rem;
   background-color: var(--accent-plum);
   border: 1px solid var(--accent-plum);
   color: #FFFFFF;
@@ -273,7 +273,8 @@ nextjs-portal,
 .nav-cta-btn:hover {
   background-color: var(--accent-plum-hover);
   border-color: var(--accent-plum-hover);
-  transform: translateY(-1px);
+  /* transform: translateY(-1px); */
+  font-weight: 800;
 }
 
 .nav-cta-btn.active {
@@ -567,18 +568,20 @@ nextjs-portal,
   justify-content: center;
   gap: 8px;
   padding: 12px 28px;
-  border-radius: var(--radius-sm);
-  background-color: var(--accent-plum);
+  border-radius: 3rem;
+  background: linear-gradient(180deg, #7C3AED 0%, #370467 100%);;
   color: #FFFFFF;
   font-size: 14.5px;
   font-weight: 700;
   transition: all var(--trans-fast);
+  
 }
 
 .btn-solid-plum:hover {
   background-color: var(--accent-plum-hover);
-  transform: translateY(-2px);
+  /* transform: translateY(-2px); */
   box-shadow: 0 4px 14px rgba(124, 58, 237, 0.3);
+  font-weight:800;
 }
 
 /* Secondary Outlined Button */
@@ -588,7 +591,7 @@ nextjs-portal,
   justify-content: center;
   gap: 8px;
   padding: 12px 26px;
-  border-radius: var(--radius-sm);
+  border-radius: 3rem;
   background-color: transparent;
   border: 1px solid var(--border-light);
   color: var(--text-primary);
@@ -601,7 +604,8 @@ nextjs-portal,
   border-color: var(--accent-plum);
   background-color: var(--bg-surface);
   color: var(--text-primary);
-  transform: translateY(-2px);
+  /* transform: translateY(-2px); */
+  font-weight: 800;
 }
 
 /* Hero Profile Frame - Clean Matte Frame */
@@ -1359,7 +1363,7 @@ nextjs-portal,
 .btn-form-submit {
   width: 100%;
   padding: 12px 20px;
-  border-radius: var(--radius-xs);
+  border-radius: 3rem;
   background-color: var(--accent-plum);
   color: #FFFFFF;
   font-size: 14.5px;
@@ -1369,8 +1373,9 @@ nextjs-portal,
 
 .btn-form-submit:hover:not(:disabled) {
   background-color: var(--accent-plum-hover);
-  transform: translateY(-2px);
+  /* transform: translateY(-2px); */
   box-shadow: 0 1px 6px rgba(124, 58, 237, 0.3);
+  font-weight: 800;
 }
 
 .btn-form-submit:disabled {
