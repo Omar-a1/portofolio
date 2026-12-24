@@ -1253,6 +1253,137 @@ nextjs-portal,
   direction: ltr;
 }
 
+/* GitHub More Projects Card */
+.github-more-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 32px;
+  padding: 22px 24px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-divider);
+  border-radius: var(--radius-lg);
+  transition: border-color var(--trans-smooth), transform var(--trans-smooth), box-shadow var(--trans-smooth);
+}
+
+@media (min-width: 640px) {
+  .github-more-card {
+    flex-direction: row;
+    align-items: center;
+    padding: 24px 28px;
+  }
+}
+
+.github-more-card:hover {
+  border-color: var(--border-plum);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.28);
+}
+
+.github-more-card-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
+
+.github-more-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+  border-radius: var(--radius-md);
+  background-color: #101418;
+  border: 1px solid var(--border-divider);
+  color: var(--text-primary);
+  transition: border-color var(--trans-fast), color var(--trans-fast);
+}
+
+.github-more-card:hover .github-more-card-icon {
+  border-color: var(--border-plum);
+  color: var(--accent-plum-light);
+}
+
+.github-more-card-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.github-more-card-handle-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.github-more-card-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--accent-amber-warm);
+  flex-shrink: 0;
+}
+
+.github-more-card-handle {
+  font-family: var(--font-inter), monospace;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--accent-amber-warm);
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.github-more-card-desc {
+  font-family: var(--font-alexandria), var(--font-noto-sans-arabic), sans-serif;
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+@media (min-width: 640px) {
+  .github-more-card-desc {
+    font-size: 16.5px;
+  }
+}
+
+.github-more-card-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border-radius: var(--radius-sm);
+  background-color: var(--accent-plum);
+  border: 1px solid var(--accent-plum);
+  color: #FFFFFF;
+  font-family: var(--font-alexandria), sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: all var(--trans-fast);
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .github-more-card-btn {
+    width: auto;
+  }
+}
+
+.github-more-card-btn:hover {
+  background-color: var(--accent-plum-hover);
+  border-color: var(--accent-plum-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(124, 58, 237, 0.32);
+}
+
 /* ==============================================================
    Contact Section
    ============================================================== */

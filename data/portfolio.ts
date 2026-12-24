@@ -173,6 +173,20 @@ export const projectsList: ProjectItem[] = [
   },
 ];
 
+export interface GithubProfile {
+  username: string;
+  url: string;
+  description: string;
+  ctaLabel: string;
+}
+
+export const githubProfile: GithubProfile = {
+  username: "Omar-a1",
+  url: "https://github.com/Omar-a1",
+  description: "يمكنك تصفح المزيد من المشاريع هنا",
+  ctaLabel: "زيارة الحساب",
+};
+
 export const contactChannels: ContactChannel[] = [
   {
     label: "البريد الإلكتروني المباشر",

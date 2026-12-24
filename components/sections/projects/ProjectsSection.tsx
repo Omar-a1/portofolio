@@ -9,8 +9,9 @@ import {
   CarouselNext,
   CarouselIndicators,
 } from "@/components/ui";
-import { projectsList } from "@/data/portfolio";
+import { projectsList, githubProfile } from "@/data/portfolio";
 import ProjectCard from "./ProjectCard";
+import GithubCard from "./GithubCard";
 
 export default function ProjectsSection() {
   return (
@@ -61,6 +62,8 @@ export default function ProjectsSection() {
             </div>
           </div>
         </Carousel>
+
+        <GithubCard profile={githubProfile} />
       </div>
     </section>
   );
