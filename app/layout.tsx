@@ -1,19 +1,16 @@
 import type { Metadata } from "next";
-import localFont from "next/font/local";
-import { Inter } from "next/font/google";
+import { Alexandria, Noto_Sans_Arabic, Inter } from "next/font/google";
 import "./globals.css";
 
-const koLab = localFont({
-  src: "../public/KOLab-Bold.woff2",
-  variable: "--font-ko-lab",
-  weight: "700",
+const alexandria = Alexandria({
+  variable: "--font-alexandria",
+  subsets: ["arabic", "latin"],
   display: "swap",
 });
 
-const koSans = localFont({
-  src: "../public/KOSans-Bold.woff2",
-  variable: "--font-ko-sans",
-  weight: "700",
+const notoSansArabic = Noto_Sans_Arabic({
+  variable: "--font-noto-sans-arabic",
+  subsets: ["arabic", "latin"],
   display: "swap",
 });
 
@@ -46,7 +43,7 @@ export default function RootLayout({
   return (
     <html lang="ar" dir="rtl" className="scroll-smooth">
       <body
-        className={`${koLab.variable} ${koSans.variable} ${inter.variable}`}
+        className={`${alexandria.variable} ${notoSansArabic.variable} ${inter.variable}`}
       >
         {children}
       </body>
