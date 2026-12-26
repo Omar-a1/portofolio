@@ -29,6 +29,8 @@ export interface ProjectItem {
   problemSolved: string;
   tags: string[];
   demoUrl: string;
+  demoLabel?: string;
+  demoNote?: string;
   githubUrl: string;
   image: string;
 }
@@ -144,6 +146,8 @@ export const projectsList: ProjectItem[] = [
       "تنظيم سجلات العملاء والحالات والمهام في لوحة تحكم واحدة وسريعة، مما يقلل الوقت الضائع في المتابعات اليدوية ويزيد من دقة تتبع البيانات.",
     tags: ["JavaScript", "Node.js", "Express", "Database (Mongo DB)"],
     demoUrl: "https://mycustomers.vercel.app",
+    demoLabel: "معاينة (يتطلب دخول)",
+    demoNote: "التجربة المباشرة محمية بتسجيل دخول — يمكنك استعراض الكود المصدري على GitHub.",
     githubUrl: "https://github.com/Omar-a1/mycustomers",
     image: "/images/project-customers.png",
   },
@@ -194,14 +198,9 @@ export const contactChannels: ContactChannel[] = [
     href: "mailto:3ommar.mail@gmail.com",
   },
   {
-    label: "واتساب (محادثة مباشرة)",
+    label: "واتساب / الهاتف",
     value: "+20 1098473553",
     href: "https://wa.me/201098473553",
     external: true,
-  },
-  {
-    label: "رقم الهاتف",
-    value: "+20 1098473553",
-    href: "tel:+201098473553",
   },
 ];

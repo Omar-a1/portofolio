@@ -19,18 +19,16 @@ export default function ContactForm() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    setIsSubmitting(true);
+    const mailtoLink = `mailto:3ommar.mail@gmail.com?subject=${encodeURIComponent(
+      "تواصل جديد من موقعك الشخصي"
+    )}&body=${encodeURIComponent(
+      `الاسم: ${formData.name}\nالبريد: ${formData.email}\n\nالرسالة:\n${formData.message}`
+    )}`;
 
-    setTimeout(() => {
-      setIsSubmitting(false);
-      setIsSubmitted(true);
-      const mailtoLink = `mailto:3ommar.mail@gmail.com?subject=${encodeURIComponent(
-        "تواصل جديد من موقعك الشخصي"
-      )}&body=${encodeURIComponent(
-        `الاسم: ${formData.name}\nالبريد: ${formData.email}\n\nالرسالة:\n${formData.message}`
-      )}`;
-      window.location.href = mailtoLink;
-    }, 500);
+    setIsSubmitting(true);
+    window.location.href = mailtoLink;
+    setIsSubmitting(false);
+    setIsSubmitted(true);
   };
 
   return (
@@ -91,12 +89,21 @@ export default function ContactForm() {
           disabled={isSubmitting}
           className="btn-form-submit"
         >
-          {isSubmitting ? "جاري المعالجة..." : "إرسال الرسالة"}
+          {isSubmitting ? "جاري التجهيز..." : "إرسال عبر البريد الإلكتروني"}
         </button>
 
         {isSubmitted && (
-          <div className="form-alert-success">
-            تم فتح برنامج البريد الإلكتروني لإرسال رسالتك مباشرة، شكراً لتواصلك!
+          <div className="form-alert-success" role="status">
+            تم تجهيز الرسالة لتطبيق البريد لديك. إذا لم يفتح تلقائياً، يمكنك
+            مراسلتي مباشرة على{" "}
+            <a
+              href="mailto:3ommar.mail@gmail.com"
+              className="form-alert-link"
+              dir="ltr"
+            >
+              3ommar.mail@gmail.com
+            </a>
+            .
           </div>
         )}
       </form>

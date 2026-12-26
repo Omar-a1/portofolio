@@ -90,6 +90,12 @@ button {
   cursor: pointer;
 }
 
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent-amber-warm);
+  outline-offset: 3px;
+}
+
 /* Hide Next.js dev overlay indicator */
 nextjs-portal,
 [data-nextjs-toast],
@@ -569,19 +575,17 @@ nextjs-portal,
   gap: 8px;
   padding: 12px 28px;
   border-radius: 3rem;
-  background: linear-gradient(180deg, #7C3AED 0%, #370467 100%);;
+  background: linear-gradient(180deg, #8B5CF6 0%, #6D28D9 100%);
   color: #FFFFFF;
   font-size: 14.5px;
   font-weight: 700;
   transition: all var(--trans-fast);
-  
 }
 
 .btn-solid-plum:hover {
-  background-color: var(--accent-plum-hover);
-  /* transform: translateY(-2px); */
-  box-shadow: 0 4px 14px rgba(124, 58, 237, 0.3);
-  font-weight:800;
+  background: linear-gradient(180deg, #9F7AEA 0%, #7C3AED 100%);
+  box-shadow: 0 4px 14px rgba(124, 58, 237, 0.35);
+  font-weight: 800;
 }
 
 /* Secondary Outlined Button */
@@ -608,7 +612,7 @@ nextjs-portal,
   font-weight: 800;
 }
 
-/* Hero Profile Frame - Clean Matte Frame */
+/* Hero Profile Avatar - Transparent Cutout */
 .hero-editorial-photo {
   flex-shrink: 0;
   animation: floatMuted 7s ease-in-out infinite;
@@ -616,28 +620,22 @@ nextjs-portal,
 
 .photo-matte-frame {
   position: relative;
-  width: 250px;
-  height: 320px;
-  border-radius: var(--radius-md);
-  overflow: hidden;
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-divider);
-  transition: border-color var(--trans-fast);
+  width: 240px;
+  height: 240px;
+  background: transparent;
+  border: none;
 }
 
 @media (min-width: 640px) {
   .photo-matte-frame {
-    width: 280px;
-    height: 360px;
+    width: 300px;
+    height: 300px;
   }
 }
 
-.photo-matte-frame:hover {
-  border-color: var(--border-plum);
-}
-
 .photo-matte-frame img {
-  object-fit: cover;
+  object-fit: contain;
+  filter: drop-shadow(0 18px 34px rgba(0, 0, 0, 0.45));
 }
 
 /* ==============================================================
@@ -842,11 +840,21 @@ nextjs-portal,
 
 .stack-item-row {
   display: flex;
+  flex-direction: column;
   align-items: flex-start;
-  justify-content: space-between;
+  gap: 6px;
   padding-bottom: 14px;
   border-bottom: 1px solid rgba(30, 36, 33, 0.6);
   transition: transform var(--trans-fast);
+}
+
+@media (min-width: 640px) {
+  .stack-item-row {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+  }
 }
 
 .stack-item-row:hover {
@@ -865,6 +873,7 @@ nextjs-portal,
   display: flex;
   align-items: center;
   gap: 8px;
+  flex-shrink: 0;
 }
 
 .tech-dot-indicator {
@@ -872,12 +881,22 @@ nextjs-portal,
   height: 5px;
   border-radius: 50%;
   background-color: var(--accent-amber-warm);
+  flex-shrink: 0;
 }
 
 .stack-tech-role {
   font-size: 13px;
   color: var(--text-muted);
-  text-align: left;
+  text-align: right;
+  line-height: 1.65;
+  padding-inline-start: 13px;
+}
+
+@media (min-width: 640px) {
+  .stack-tech-role {
+    text-align: left;
+    padding-inline-start: 0;
+  }
 }
 
 /* ==============================================================
@@ -935,6 +954,8 @@ nextjs-portal,
   width: 100%;
   padding-top: 6px;
   padding-bottom: 8px;
+  -webkit-mask-image: linear-gradient(to left, #000 0%, #000 88%, transparent 100%);
+  mask-image: linear-gradient(to left, #000 0%, #000 88%, transparent 100%);
 }
 
 .carousel-track {
@@ -1214,6 +1235,16 @@ nextjs-portal,
   border-radius: var(--radius-full);
 }
 
+.project-card-demo-note {
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: var(--accent-amber-warm);
+  background-color: var(--accent-amber-subtle);
+  border: 1px solid rgba(217, 119, 6, 0.35);
+  border-radius: var(--radius-xs);
+  padding: 8px 12px;
+}
+
 .project-card-footer {
   display: flex;
   align-items: center;
@@ -1221,6 +1252,13 @@ nextjs-portal,
   gap: 12px;
   padding-top: 16px;
   border-top: 1px solid var(--border-divider);
+}
+
+.project-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
 }
 
 .project-card-cta {
@@ -1243,6 +1281,27 @@ nextjs-portal,
   border-color: var(--accent-plum);
   color: #FFFFFF;
   transform: translateY(-1px);
+}
+
+.project-card-github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 9px 14px;
+  border-radius: var(--radius-sm);
+  background-color: transparent;
+  border: 1px solid var(--border-divider);
+  color: var(--text-muted);
+  font-family: var(--font-alexandria), sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all var(--trans-fast);
+}
+
+.project-card-github-link:hover {
+  border-color: var(--border-plum);
+  color: var(--text-primary);
+  background-color: rgba(255, 255, 255, 0.03);
 }
 
 .project-card-code-num {
@@ -1523,6 +1582,14 @@ nextjs-portal,
   color: var(--text-primary);
   font-size: 13.5px;
   text-align: center;
+  line-height: 1.7;
+}
+
+.form-alert-link {
+  color: var(--accent-amber-warm);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 /* ==============================================================

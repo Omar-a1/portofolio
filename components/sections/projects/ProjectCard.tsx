@@ -46,16 +46,32 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
           ))}
         </ul>
 
+        {project.demoNote && (
+          <p className="project-card-demo-note">{project.demoNote}</p>
+        )}
+
         <div className="project-card-footer">
-          <a
-            href={project.demoUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="project-card-cta"
-          >
-            <span>معاينة مباشرة</span>
-            <ArrowUpLeft size={16} strokeWidth={2.3} aria-hidden="true" />
-          </a>
+          <div className="project-card-actions">
+            <a
+              href={project.demoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-card-cta"
+            >
+              <span>{project.demoLabel ?? "معاينة مباشرة"}</span>
+              <ArrowUpLeft size={16} strokeWidth={2.3} aria-hidden="true" />
+            </a>
+
+            <a
+              href={project.githubUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="project-card-github-link"
+            >
+              <span>الكود</span>
+              <ArrowUpLeft size={15} strokeWidth={2.1} aria-hidden="true" />
+            </a>
+          </div>
 
           <span className="project-card-code-num" aria-hidden="true">
             #{project.num}
